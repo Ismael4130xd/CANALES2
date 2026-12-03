@@ -1,30 +1,33 @@
 # Portafolio digital: Bioseguridad en el laboratorio clínico
 
-Proyecto académico estático desarrollado en HTML, CSS y JavaScript.
+Sitio académico estático desarrollado en HTML, CSS y JavaScript.
 
-## Contenido del sitio
+## Contenido
 
 - Presentación, objetivos, fundamentos y principios de bioseguridad.
 - Riesgos biológicos, químicos y físicos con pestañas interactivas.
 - Equipos de protección personal, higiene de manos y manipulación de muestras.
 - Gestión de residuos y actuación general ante incidentes.
 - Metodología, conclusiones, bibliografía y equipo.
-- Video del proyecto en la sección **Evidencias**.
+- Video del proyecto en **Evidencias**.
 - Seis fichas personales en **Anexos**, con visor para ampliar las imágenes.
 - Cuestionario autocorregible.
 
-## Multimedia
+Las seis fichas y el video están integrados dentro de `index.html`, así que el sitio funciona como un único archivo estático.
 
-Las seis fichas y el video están integrados como datos dentro de `index.html`, para que la página funcione como un único archivo estático, de forma similar al portafolio de referencia. La carpeta `assets/` incluida en el ZIP conserva las versiones optimizadas y los originales para futuras modificaciones; no es necesaria para que la versión publicada actual muestre las imágenes y el video.
+## Publicar con GitHub Pages
 
-## Activar GitHub Pages
+Este proyecto no necesita un proceso de compilación. Para publicarlo:
 
 1. Abre **Settings → Pages** en este repositorio.
-2. En **Build and deployment → Source**, selecciona **GitHub Actions** y guarda.
-3. Abre **Actions** y ejecuta de nuevo **Deploy portfolio to GitHub Pages**.
-4. Cuando el flujo termine correctamente, la URL del sitio aparecerá en **Settings → Pages**.
+2. En **Build and deployment**, en **Source**, selecciona **Deploy from a branch**.
+3. En **Branch**, selecciona `main`.
+4. En la carpeta, selecciona `/(root)`.
+5. Pulsa **Save**.
 
-El flujo de despliegue ya está en el repositorio. La conexión de GitHub usada para subir el código no tiene permiso para crear la configuración inicial de Pages por API, por lo que el propietario debe seleccionar la fuente una vez desde Settings.
+GitHub publicará el archivo `index.html` y mostrará el enlace del sitio en esa misma sección de Pages. Los siguientes cambios en `main` se publicarán desde la rama seleccionada.
+
+La integración conectada puede modificar archivos del repositorio, pero no puede habilitar la primera configuración de Pages desde la API; ese ajuste inicial debe hacerse desde Settings con la cuenta propietaria.
 
 ## Nota de revisión de integrantes
 
