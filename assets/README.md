@@ -1,0 +1,1 @@
+Sube aquí los seis archivos WebP de las fichas personales, `video-portafolio.mp4` y `video-poster.webp`. Sus nombres deben coincidir exactamente con los indicados en el README de la raíz y en `index.html`.
