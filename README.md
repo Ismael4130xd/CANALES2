@@ -1,6 +1,6 @@
 # Portafolio digital: Bioseguridad en el laboratorio clínico
 
-Proyecto académico estático en HTML, CSS y JavaScript.
+Proyecto académico estático desarrollado en HTML, CSS y JavaScript.
 
 ## Contenido del sitio
 
@@ -13,20 +13,9 @@ Proyecto académico estático en HTML, CSS y JavaScript.
 - Seis fichas personales en **Anexos**, con visor para ampliar las imágenes.
 - Cuestionario autocorregible.
 
-## Archivos multimedia necesarios
+## Multimedia
 
-El archivo `index.html` ya enlaza los siguientes archivos dentro de la carpeta `assets/`:
-
-- `01-arlette-durand.webp`
-- `02-elizabeth-siaden.webp`
-- `03-darwin-gosgote.webp`
-- `04-yonel-huaman.webp`
-- `05-ismael-palacios.webp`
-- `06-ficha-integrante.webp`
-- `video-portafolio.mp4`
-- `video-poster.webp`
-
-Estos archivos están incluidos en `Bioseguridad_Web_Con_Evidencias_Anexos.zip`. Extrae el ZIP y sube la carpeta `assets` completa al directorio raíz de este repositorio (GitHub → Add file → Upload files). La carpeta debe quedar al mismo nivel que `index.html`.
+Las seis fichas y el video están integrados como datos dentro de `index.html`, para que la página funcione como un único archivo estático, de forma similar al portafolio de referencia. La carpeta `assets/` incluida en el ZIP conserva las versiones optimizadas y los originales para futuras modificaciones; no es necesaria para que la versión publicada actual muestre las imágenes y el video.
 
 ## Activar GitHub Pages
 
